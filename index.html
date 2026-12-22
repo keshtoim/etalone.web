@@ -4,87 +4,67 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title data-ru="etalone — дневник силовых тренировок" data-en="etalone — strength training log">etalone — дневник силовых тренировок</title>
-    <meta name="description" content="etalone — Android-приложение для записи силовых тренировок с ИИ-тренером. Android strength training log with an AI coach.">
-    <meta name="theme-color" content="#101010">
+    <meta name="description" content="etalone — дневник силовых тренировок для Android. Планы, подходы, отдых и прогресс. Работает без регистрации.">
+    <meta name="theme-color" content="#101110">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="style.css">
+    <script src="lang.js" defer></script>
 </head>
-<body>
-<div class="page">
-    <header>
-        <a class="brand" href="./">
-            <svg class="icon" viewBox="30 29.5 120 120" aria-hidden="true"><path fill-rule="evenodd" d="M96.6438 29.5L150.002 82.8572V149.5H83.36L30.001 96.1416L30.0012 67.7886H30L30.001 29.5H96.6438ZM42.0016 41.5V89.5L90.0022 137.5H138.002V89.5L90.0022 41.5H42.0016Z"/></svg>
-            etalone
-        </a>
-        <div class="lang" role="group" aria-label="Language">
-            <button type="button" data-set="ru">RU</button>
-            <button type="button" data-set="en">EN</button>
-        </div>
-    </header>
-
-    <main class="hero">
-        <div>
-            <svg class="icon" viewBox="30 29.5 120 120" aria-hidden="true"><path fill-rule="evenodd" d="M96.6438 29.5L150.002 82.8572V149.5H83.36L30.001 96.1416L30.0012 67.7886H30L30.001 29.5H96.6438ZM42.0016 41.5V89.5L90.0022 137.5H138.002V89.5L90.0022 41.5H42.0016Z"/></svg>
-            <span class="eyebrow"><span data-lang="ru">Математика спорта</span><span data-lang="en">The math of sport</span></span>
-            <h1><span data-lang="ru">Дневник силовых тренировок</span><span data-lang="en">Strength training log</span></h1>
+<body id="top">
+<header class="wrap">
+    <a class="brand" href="index.html"><svg class="icon" viewBox="30 29.5 120 120" aria-hidden="true"><path fill-rule="evenodd" d="M96.6438 29.5L150.002 82.8572V149.5H83.36L30.001 96.1416L30.0012 67.7886H30L30.001 29.5H96.6438ZM42.0016 41.5V89.5L90.0022 137.5H138.002V89.5L90.0022 41.5H42.0016Z"/></svg>etalone</a>
+    <nav><a href="#features"><span data-lang="ru">Возможности</span><span data-lang="en">Features</span></a><a href="#install"><span data-lang="ru">Установка</span><span data-lang="en">Installation</span></a><a href="#contact"><span data-lang="ru">Контакты</span><span data-lang="en">Contact</span></a></nav>
+    <div class="lang" role="group" aria-label="Language"><button data-set="ru">RU</button><button data-set="en">EN</button></div>
+</header>
+<main>
+    <section class="wrap hero">
+        <div class="copy">
+            <div class="tag"><span data-lang="ru">Дневник силовых тренировок</span><span data-lang="en">Strength training log</span></div>
+            <h1><span data-lang="ru">Каждый<br>подход<br><strong>на счету.</strong></span><span data-lang="en">Make<br>every set<br><strong>count.</strong></span></h1>
+            <p><span data-lang="ru">Планируй тренировки, записывай подходы и смотри, как растут рабочие веса. Всё в телефоне, даже без интернета.</span><span data-lang="en">Plan workouts, log sets and see your lifts improve. Right on your phone, even offline.</span></p>
             <a class="download" download href="downloads/etalone-1.3.0-341.apk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-lang="ru">Скачать APK</span><span data-lang="en">Download APK</span></a>
             <div class="version">1.3.0 · <span data-lang="ru">сборка 341 · 22 декабря 2026</span><span data-lang="en">build 341 · December 22, 2026</span></div>
-            <p class="lead" data-lang="ru">Записывай подходы, следи за прогрессом и спрашивай ИИ-тренера. Данные хранятся на телефоне, аккаунт нужен только для резервной копии.</p>
-            <p class="lead" data-lang="en">Log your sets, follow your progress and ask the AI coach. Your data stays on the phone; an account is only needed for the backup.</p>
-            <ul class="tags">
-                <li>Android 8+</li>
-                <li><span data-lang="ru">177 упражнений</span><span data-lang="en">177 exercises</span></li>
-                <li><span data-lang="ru">Без рекламы</span><span data-lang="en">No ads</span></li>
-            </ul>
+            <div class="platform">Android 8.0+ &nbsp; / &nbsp; <span data-lang="ru">Без рекламы и регистрации</span><span data-lang="en">No ads or sign-up</span></div>
         </div>
-
-        <div class="workout">
-            <div class="workout-head">
-                <b><span data-lang="ru">Жим лёжа</span><span data-lang="en">Bench press</span></b>
-                <span><span data-lang="ru">гриф 20 кг</span><span data-lang="en">20 kg bar</span></span>
+        <div class="stage">
+            <div class="plate" aria-hidden="true"><b>20 KG</b><b>etalone</b></div>
+            <div class="device">
+                <div class="status">10:24 <i></i> ▰</div>
+                <div class="phonebrand"><svg class="icon" viewBox="30 29.5 120 120" aria-hidden="true"><path fill-rule="evenodd" d="M96.6438 29.5L150.002 82.8572V149.5H83.36L30.001 96.1416L30.0012 67.7886H30L30.001 29.5H96.6438ZM42.0016 41.5V89.5L90.0022 137.5H138.002V89.5L90.0022 41.5H42.0016Z"/></svg> etalone</div>
+                <small><span data-lang="ru">Тренировка</span><span data-lang="en">Workout</span> · 32:18</small>
+                <h3><span data-lang="ru">Грудь и трицепс</span><span data-lang="en">Chest &amp; triceps</span></h3>
+                <div class="log">
+                    <div class="exercise"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10M4 7h3v10H4zM17 7h3v10h-3zM1 10v4M23 10v4"/></svg><span data-lang="ru">Жим лёжа</span><span data-lang="en">Bench press</span></div>
+                    <ol>
+                    <li><i>1</i><b>40 <span data-lang="ru">кг</span><span data-lang="en">kg</span></b><b>× 10</b><em>✓</em></li>
+                    <li><i>2</i><b>70 <span data-lang="ru">кг</span><span data-lang="en">kg</span></b><b>× 8</b><em>✓</em></li>
+                    <li><i>3</i><b>80 <span data-lang="ru">кг</span><span data-lang="en">kg</span></b><b>× 6</b><em>✓</em></li>
+                    <li><i>4</i><b>85 <span data-lang="ru">кг</span><span data-lang="en">kg</span></b><b>× 5</b><em>✓</em></li>
+                    </ol>
+                    <button class="demo" aria-live="polite"><span data-lang="ru">Отметить подход</span><span data-lang="en">Log set</span></button>
+                </div>
+                <div class="mini"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4v16h18M6 15l5-6 4 3 6-8"/></svg><span data-lang="ru">Рабочий вес</span><span data-lang="en">Working weight</span><svg viewBox="0 0 100 30"><path d="M0 26L18 19L31 21L47 10L61 15L78 5L86 8L99 2"/></svg></div>
             </div>
-            <ol class="sets">
-                <li class="set"><span class="n">1</span><span class="w">40 <small>kg</small> × 10</span><span class="effort" style="--dot: var(--warmup)"><span data-lang="ru">Разминка</span><span data-lang="en">Warm-up</span></span></li>
-                <li class="set"><span class="n">2</span><span class="w">70 <small>kg</small> × 8</span><span class="effort" style="--dot: var(--green)"><span data-lang="ru">Лёгкий</span><span data-lang="en">Light</span></span></li>
-                <li class="set"><span class="n">3</span><span class="w">80 <small>kg</small> × 6</span><span class="effort" style="--dot: var(--medium)"><span data-lang="ru">Средний</span><span data-lang="en">Medium</span></span></li>
-                <li class="set"><span class="n">4</span><span class="w">85 <small>kg</small> × 5</span><span class="effort" style="--dot: var(--heavy)"><span data-lang="ru">Тяжёлый</span><span data-lang="en">Heavy</span></span></li>
-            </ol>
-            <div class="scale" aria-hidden="true">
-                <i style="--dot: var(--warmup)"></i><i style="--dot: var(--green)"></i><i style="--dot: var(--medium)"></i><i style="--dot: var(--heavy)"></i><i style="--dot: var(--max)"></i>
-            </div>
-            <div class="note">
-                <span data-lang="ru"><b>ИИ-тренер:</b> четвёртый подход шёл тяжело. В следующий раз оставь 85 кг и добери до 3×6.</span>
-                <span data-lang="en"><b>AI coach:</b> the fourth set was hard. Next time keep 85 kg and build up to 3×6.</span>
-            </div>
+            <div class="float"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 14a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 14l3-4M10 1h4M18 7l2-2"/></svg><div><small><span data-lang="ru">Отдых</span><span data-lang="en">Rest</span></small><b>01:30</b></div></div>
         </div>
-    </main>
-
-    <ul class="features">
-        <li><div class="mark" style="--dot: var(--green)"></div><b><span data-lang="ru">Тренировки и шаблоны</span><span data-lang="en">Workouts and templates</span></b><p><span data-lang="ru">Подходы, суперсеты, таймер отдыха и план на неделю с напоминаниями.</span><span data-lang="en">Sets, supersets, a rest timer and a weekly plan with reminders.</span></p></li>
-        <li><div class="mark" style="--dot: var(--pink)"></div><b><span data-lang="ru">Каталог и карта мышц</span><span data-lang="en">Catalog and muscle map</span></b><p><span data-lang="ru">Техника и частые ошибки для каждого упражнения, нагрузка по мышцам.</span><span data-lang="en">Technique and common mistakes for every exercise, load by muscle.</span></p></li>
-        <li><div class="mark" style="--dot: var(--medium)"></div><b><span data-lang="ru">ИИ-тренер</span><span data-lang="en">AI coach</span></b><p><span data-lang="ru">Советы по весу и технике, программы и разбор тренировок через твой ключ Gemini, OpenAI или Claude.</span><span data-lang="en">Advice on weight and form, programs and reviews with your own Gemini, OpenAI or Claude key.</span></p></li>
-        <li><div class="mark" style="--dot: var(--heavy)"></div><b><span data-lang="ru">Травмы и ограничения</span><span data-lang="en">Injuries and limits</span></b><p><span data-lang="ru">Приложение помечает опасные упражнения и предлагает замену.</span><span data-lang="en">Risky exercises are flagged, with replacements offered.</span></p></li>
-        <li><div class="mark" style="--dot: var(--max)"></div><b><span data-lang="ru">Прогресс</span><span data-lang="en">Progress</span></b><p><span data-lang="ru">Рекорды, объём, графики по упражнениям и замеры тела.</span><span data-lang="en">Records, volume, charts per exercise and body measurements.</span></p></li>
-        <li><div class="mark" style="--dot: var(--warmup)"></div><b><span data-lang="ru">Импорт</span><span data-lang="en">Import</span></b><p><span data-lang="ru">Из Strong, Hevy, файлов любого формата и фото бумажного дневника.</span><span data-lang="en">From Strong, Hevy, files in any format and photos of a paper log.</span></p></li>
-    </ul>
-
-    <div class="cloud">
-        <p data-lang="ru"><b>Резервная копия по желанию.</b> Войди через Google, и копия будет храниться в облаке и вернётся на новом телефоне.</p>
-        <p data-lang="en"><b>Optional backup.</b> Sign in with Google to keep a copy in the cloud and get it back on a new phone.</p>
-        <a class="pill" href="privacy.html"><span data-lang="ru">Политика конфиденциальности</span><span data-lang="en">Privacy policy</span></a>
-    </div>
-
-    <footer>
-        <span>© 2026 etalone</span>
-        <nav>
-            <a href="privacy.html"><span data-lang="ru">Конфиденциальность</span><span data-lang="en">Privacy</span></a>
-            <a href="mailto:the.pelotrum@gmail.com">the.pelotrum@gmail.com</a>
-        </nav>
-    </footer>
-</div>
-<script src="lang.js"></script>
+    </section>
+    <section id="features" class="wrap reveal">
+        <div class="tag"><span data-lang="ru">Возможности</span><span data-lang="en">Features</span></div>
+        <h2><span data-lang="ru">До, во время и после<br>тренировки.</span><span data-lang="en">Before, during and after<br>your workout.</span></h2>
+        <div class="features">
+            <article><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v16H3zM7 3v4M17 3v4M3 10h18M8 15l3 3 5-5"/></svg><h3><span data-lang="ru">План на неделю</span><span data-lang="en">Plan your week</span></h3><p><span data-lang="ru">Сохрани тренировку как шаблон. Выбери дни и время, а когда придёт напоминание, начни прямо из него.</span><span data-lang="en">Save a workout as a template. Pick your days and times, then start right from the reminder.</span></p></article>
+            <article><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10M4 7h3v10H4zM17 7h3v10h-3zM1 10v4M23 10v4"/></svg><h3><span data-lang="ru">Всё о подходе</span><span data-lang="en">Log each set</span></h3><p><span data-lang="ru">Запиши вес, повторы и усилие. Таймер напомнит, когда пора вернуться к штанге.</span><span data-lang="en">Track weight, reps and effort. The rest timer tells you when to get back under the bar.</span></p></article>
+            <article><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4v16h18M6 15l5-6 4 3 6-8"/></svg><h3><span data-lang="ru">Прогресс за месяц</span><span data-lang="en">Your last 30 days</span></h3><p><span data-lang="ru">Сравни число тренировок и тоннаж с предыдущими 30 днями. Посмотри, как часто ты занимаешься и сколько времени проводишь в зале.</span><span data-lang="en">Compare workouts and tonnage with the previous 30 days. See your weekly average and total training time.</span></p></article>
+            <article><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2l9 4v6q0 6-9 10-9-4-9-10V6zM8 12l3 3 5-6"/></svg><h3><span data-lang="ru">Карта мышц</span><span data-lang="en">Muscle map</span></h3><p><span data-lang="ru">Посмотри, какие мышцы работали в последние дни. Отметь ограничения, чтобы подобрать замену упражнению.</span><span data-lang="en">See which muscles you trained recently. Mark your limitations to find alternative exercises.</span></p></article>
+            <article><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 4Q10 13 2 13Q10 13 10 22Q10 13 18 13Q10 13 10 4ZM19 2v6M16 5h6"/></svg><h3><span data-lang="ru">ИИ-тренер</span><span data-lang="en">AI coach</span></h3><p><span data-lang="ru">Попроси разобрать тренировку или составить программу. Подключи свой ключ Gemini, OpenAI или Claude.</span><span data-lang="en">Ask for a workout review or a training plan. Connect your own Gemini, OpenAI or Claude API key.</span></p></article>
+            <article><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 14v7h18v-7"/></svg><h3><span data-lang="ru">Перенос дневника</span><span data-lang="en">Bring your history</span></h3><p><span data-lang="ru">Импортируй CSV из Strong или Hevy. Бумажные записи можно перенести по фото с помощью ИИ.</span><span data-lang="en">Import a Strong or Hevy CSV. With AI enabled, bring in handwritten logs from photos.</span></p></article>
+        </div>
+    </section>
+    <section id="install" class="wrap reveal">
+        <div><div class="tag">Android 8.0+</div><h2><span data-lang="ru">Пора в зал.</span><span data-lang="en">Time to lift.</span></h2><a href="#top"><span data-lang="ru">К скачиванию ↑</span><span data-lang="en">Back to download ↑</span></a></div>
+        <ol><li><span data-lang="ru">Скачай APK на телефон и открой файл в загрузках.</span><span data-lang="en">Download the APK to your phone and open it from Downloads.</span></li><li><span data-lang="ru">Если Android попросит разрешение, разреши установку из этого источника. После установки разрешение можно отозвать.</span><span data-lang="en">If Android asks, allow installation from this source. You can revoke the permission afterwards.</span></li><li><span data-lang="ru">Нажми «Установить» или «Обновить». Для первой тренировки аккаунт не нужен.</span><span data-lang="en">Tap Install or Update. No account needed to start your first workout.</span></li></ol>
+    </section>
+</main>
+<footer class="wrap" id="contact"><a class="brand" href="index.html"><svg class="icon" viewBox="30 29.5 120 120" aria-hidden="true"><path fill-rule="evenodd" d="M96.6438 29.5L150.002 82.8572V149.5H83.36L30.001 96.1416L30.0012 67.7886H30L30.001 29.5H96.6438ZM42.0016 41.5V89.5L90.0022 137.5H138.002V89.5L90.0022 41.5H42.0016Z"/></svg>etalone</a><div><span data-lang="ru">Вопросы и предложения</span><span data-lang="en">Questions and feedback</span><br><a href="mailto:the.pelotrum@gmail.com">the.pelotrum@gmail.com</a></div><a href="#top"><span data-lang="ru">Наверх</span><span data-lang="en">Top</span> ↑</a></footer>
 </body>
 </html>
